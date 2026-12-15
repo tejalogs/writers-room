@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.4.0 — 2026-12-15
 
 Lessons from two weeks of real blog and podcast reviews by an editor and a review panel. Drafts that passed the linter
 still read as surface-level tips in hard English: short intros, thin FAQs, no visuals, no insider reasoning.
