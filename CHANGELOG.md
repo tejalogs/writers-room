@@ -1,5 +1,34 @@
 # Changelog
 
+## Unreleased
+
+Lessons from two weeks of real blog and podcast reviews by an editor and a review panel. Drafts that passed the linter
+still read as surface-level tips in hard English: short intros, thin FAQs, no visuals, no insider reasoning.
+
+### Added
+- **`craft/depth.md`:**
+  - A one-sentence non-obvious thesis before drafting.
+  - Every main section written as problem → why it really happens (the insider mechanism) → the expert fix, from a
+    top practitioner's lens, with a "most do X; experts do Y, because Z" contrast. Expertise is never faked.
+  - Plain English for second-language readers: 12-18 word sentences, simple active verbs, everyday words.
+  - A framed reader example that runs through the piece.
+  - A critique checklist.
+- **SKILL.md load table:** `depth.md` loads at angle (thesis), outline (section shape), draft (plain English, reader
+  example) and critique (checklist).
+
+### Changed
+- **Blog lengths are longer.** For example, answer posts are 1,800-2,400 words and playbooks 1,800-2,800, for the
+  article without the FAQ. The extra length comes from depth, never padding.
+- **The blog anatomy has an introduction of 110-160 words (6-9 lines) before the answer block.**
+- **The FAQ has 5-7 questions phrased the way people ask in forums, each answered in 60-100 words.** Questions are
+  written in your own words and never copied, quoted or linked.
+- **Visuals:** 2-3 per post.
+  - At least one table.
+  - Charts only with sourced numbers.
+  - Diagrams and decision trees, which may be fenced text trees.
+- **`hooks.md`:** a framed worked example of the reader's own problem with a concrete anchor is allowed and isn't a
+  "you" scene. "Imagine…" openings and prop scenes are still blocked by `hooks_check.py`.
+
 ## v0.3.2 — 2026-11-18
 
 A real user test produced a blog that scored 97/100 on the linter but was built on a study that never happened ("our research team ran the 7-Day Curriculum Autopsy… 72 seconds… 98% test coverage") and invented student quotes. The v0.3.1 anchor rule had pushed the model to *invent* anchors when the material was thin. The linter checked wording, not whether facts were real.

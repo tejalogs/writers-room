@@ -36,7 +36,7 @@ Start in the middle of a real moment, at the point of highest tension.
 - **Mechanism:** a story in progress triggers the need to know what happens next.
 - **Use only when:** you have a real moment from the story bank or an interview. Cite it. Best default for podcasts when you have one.
 - **The detail test:** the scene needs at least one detail only that story has (the 212th time, the search typed into a new tab). If every detail in your scene could appear in someone else's story (coffee, a laptop, the alarm), it isn't a scene yet. Use a different hook type.
-- **Never build a scene the material doesn't contain**, including "you" scenes the reader is asked to picture. Starting with the moment itself is always stronger than asking the reader to imagine one.
+- **Never build a scene the material doesn't contain**, including "you" scenes the reader is asked to picture. Starting with the moment itself is always stronger than asking the reader to imagine one. The one exception isn't a scene: a framed worked example of the reader's own problem with a concrete anchor ("Say you finish your second interview on a Tuesday. By Friday, nobody has written back."), with no props and no invented feelings. See `depth.md` §4.
 
 ### 2. The contrarian claim
 State the opposite of what the audience believes, flatly, without hedging.
