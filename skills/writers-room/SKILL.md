@@ -54,10 +54,10 @@ Don't load every craft file up front. Load what the stage lists, plus the previo
 | 1. Brief | `01-brief.md` | `BRAND.md` §1–5, the format file | `01-brief.md` |
 | 2. Mine | `02-mine.md` | story bank (approved only) | `02-material.md` |
 | 2b. Research | `02b-research.md` | `craft/seo-aeo.md` §1 (blogs) | `02b-research.md` |
-| 3. Angle ⏸ | `03-angle.md` | `craft/principles.md`, `craft/hooks.md`, brand `evals/what-works.md`; after writing hooks, `evals/hook-gate.md` | `03-angle.md` + `hooks.md` |
-| 4. Outline ⏸ | `04-outline.md` | format file, `craft/bridges-and-loops.md`, `craft/narrative.md`, `craft/seo-aeo.md` (blogs) | `04-outline.md` |
-| 5. Draft | `05-draft.md` | `BRAND.md` voice samples, the matching sections of `craft/examples.md` | `05-draft.md` |
-| 6. Critique | `06-critique.md` | `evals/critic-panel.md`, `craft/principles.md` (tests) | `06-critique.md` |
+| 3. Angle ⏸ | `03-angle.md` | `craft/principles.md`, `craft/hooks.md`, `craft/depth.md` §1 (the thesis), brand `evals/what-works.md`; after writing hooks, `evals/hook-gate.md` | `03-angle.md` + `hooks.md` |
+| 4. Outline ⏸ | `04-outline.md` | format file, `craft/depth.md` §2 (problem → mechanism → expert fix per section), `craft/bridges-and-loops.md`, `craft/narrative.md`, `craft/seo-aeo.md` (blogs) | `04-outline.md` |
+| 5. Draft | `05-draft.md` | `BRAND.md` voice samples, the matching sections of `craft/examples.md`, `craft/depth.md` §3-4 (plain English, reader scenario) | `05-draft.md` |
+| 6. Critique | `06-critique.md` | `evals/critic-panel.md`, `craft/principles.md` (tests), `craft/depth.md` checklist | `06-critique.md` |
 | 7. Polish | `07-polish.md` | `craft/word-craft.md`, the lint output | `final.md` + `review.md` |
 | 8. Package | `08-package.md` | the format file | `package.md` |
 
